@@ -132,7 +132,7 @@ async function main() {
     });
   }
 
-  console.log("✅ Seeded demo author (demo@neuron.blog / demo1234) and", posts.length, "posts.");
+  console.log("✅ Seeded demo author (demo@synapse.blog / demo1234) and", posts.length, "posts.");
 }
 
 main()
